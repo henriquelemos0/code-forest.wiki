@@ -1,6 +1,8 @@
 Welcome to the code-forest wiki!
 
-* How to install
+***
+How to install
+***
 
 1. Close Eclipse if it is open.
 
@@ -10,3 +12,4 @@ Welcome to the code-forest wiki!
 (create the last two folders if they does not exist)
 
 4. Installation completed! Open Eclipse!
+
