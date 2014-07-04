@@ -24,3 +24,17 @@ What else do I need to run the CodeForest?
 3. A folder containing the compiled classes. Default: \[project\]\target\classes
 
 4. A folder containing the compiled tests. Default: \[roject.dir\]\target\test-classes
+
+***
+What if they are somewhere else?
+
+If one of the previous files (jacocoagent.jar and jaguar.jar) and folders (classes and test-classes) are not in the default location you need to specify in a file named **codeforest.properties** .
+This file MUST be in the root of the project.
+
+Example:
+**jacoco.agent.jar**=C:\\Users\\youruser\\yourproject\\jacocoagent.jar
+**jaguar.jar**=C:\\Users\\youruser\\yourproject\\jaguar.jar
+**compiled.tests.dir**=C:\\Users\\youruser\\yourproject\\target\\test-classes
+**compiled.classes.dir**=C:\\Users\\youruser\\yourproject\\target\\classes
+**project.dir**=C:\\Users\\youruser\\yourproject
+
