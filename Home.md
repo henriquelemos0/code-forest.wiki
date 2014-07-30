@@ -34,10 +34,15 @@ This file MUST be in the root of the project and follow this pattern.
 Example:
 
 **jacoco.agent.jar**=C:\\Users\\youruser\\yourproject\\jacocoagent.jar
+
 **jaguar.jar**=C:\\Users\\youruser\\yourproject\\jaguar.jar
+
 **compiled.tests.dir**=C:\\Users\\youruser\\yourproject\\target\\test-classes
+
 **compiled.classes.dir**=C:\\Users\\youruser\\yourproject\\target\\classes
+
 **project.dir**=C:\\Users\\youruser\\yourproject
+
 **heuristic**=Tarantula
 
 ***
