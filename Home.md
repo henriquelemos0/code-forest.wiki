@@ -5,7 +5,7 @@ How to install
 
 1. Close Eclipse if it is open.
 
-2. Download this file [br.usp.each.saeg.code.forest.ui_1.0.0.201407032236.jar](https://github.com/henriquelemos0/code-forest/releases/download/1.0/br.usp.each.saeg.code.forest.ui_1.0.0.201407032236.jar)
+2. Download this file [br.usp.each.saeg.code.forest.ui_1.0.0.201407310955.jar](https://github.com/henriquelemos0/code-forest/releases/download/untagged-76f5f4842bde2b3bc645/br.usp.each.saeg.code.forest.ui_1.0.0.201407310955.jar)
 
 3. Paste it into {workspace}\\.metadata\\.plugins\org.eclipse.pde.core\install\plugins\
 (create the last two folders if they do not exist)
