@@ -13,16 +13,16 @@ How to install
 
 
 ***
-What else do I need to run the CodeForest?
+What else do I need to run CodeForest?
 
 
-1. The [jacocoagent.jar](https://github.com/henriquelemos0/code-forest/releases/download/1.0/jacocoagent.jar) file. Default: \[projectDir\]\jacocoagent.jar
+1. The [jacocoagent.jar](https://github.com/henriquelemos0/code-forest/releases/download/1.0/jacocoagent.jar) file. Default location: \[projectDir\]\jacocoagent.jar
 
-2. The [jaguar.jar](https://github.com/henriquelemos0/jaguar/releases/download/jaguar-0.0.5/jaguar.jar) file. Default: \[projectDir\]\jaguar.jar
+2. The [jaguar.jar](https://github.com/henriquelemos0/jaguar/releases/download/jaguar-0.0.5/jaguar.jar) file. Default location: \[projectDir\]\jaguar.jar
 
-3. A folder containing the compiled classes. Default: \[project\]\target\classes
+3. A folder containing the compiled classes. Default location: \[projectDir\]\target\classes
 
-4. A folder containing the compiled tests. Default: \[roject.dir\]\target\test-classes
+4. A folder containing the compiled tests. Default location: \[projectDir\]\target\test-classes
 
 ***
 What if they are somewhere else?
@@ -32,17 +32,19 @@ This file MUST be in the root of the project and follow this pattern.
 
 Example:
 
-**jacoco.agent.jar**=C:\\Users\\youruser\\yourproject\\jacocoagent.jar
+**jacoco.agent.jar**=C:\\\Users\\\youruser\\\yourproject\\\jacocoagent.jar
 
-**jaguar.jar**=C:\\Users\\youruser\\yourproject\\jaguar.jar
+**jaguar.jar**=C:\\\Users\\\youruser\\\yourproject\\\jaguar.jar
 
-**compiled.tests.dir**=C:\\Users\\youruser\\yourproject\\target\\test-classes
+**compiled.tests.dir**=C:\\\Users\\\youruser\\\yourproject\\\target\\\test-classes
 
-**compiled.classes.dir**=C:\\Users\\youruser\\yourproject\\target\\classes
+**compiled.classes.dir**=C:\\\Users\\\youruser\\\yourproject\\\target\\\classes
 
-**project.dir**=C:\\Users\\youruser\\yourproject
+**project.dir**=C:\\\Users\\\youruser\\\yourproject
 
 **heuristic**=Tarantula
+
+OBS.: The backslash '\\' is a Java escape character for String and char literals, so, Windows users must use double backslash '\\\' to escape it.
 
 ***
 What about the Heuristic?
