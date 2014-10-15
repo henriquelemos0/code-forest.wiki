@@ -18,7 +18,7 @@ What else do I need to run CodeForest?
 
 1. The [jacocoagent.jar](https://github.com/henriquelemos0/code-forest/releases/download/1.0/jacocoagent.jar) file. Default location: \[projectDir\]\jacocoagent.jar
 
-2. The [jaguar.jar](https://github.com/henriquelemos0/jaguar/releases/download/jaguar-0.0.5/jaguar.jar) file. Default location: \[projectDir\]\jaguar.jar
+2. The [jaguar.jar](https://github.com/henriquelemos0/jaguar/releases/download/jaguar-0.0.6/jaguar.jar) file. Default location: \[projectDir\]\jaguar.jar
 
 3. A folder containing the compiled classes. Default location: \[projectDir\]\target\classes
 
