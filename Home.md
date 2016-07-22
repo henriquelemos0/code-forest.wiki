@@ -50,7 +50,7 @@ OBS.: The backslash '\\' is a Java escape character for String and char literals
 What about the Heuristic?
 
 The default Heuristic is Tarantula. The other available heuristics are the following: 
-DRT, Jaccard; Kulczynski2; Minus; McCon; Ochiai; Op; Wong3; and Zoltar.
+DRT, Jaccard, Kulczynski2, Minus, McCon, Ochiai, Op, Wong3, and Zoltar.
   
 If you want to change that, use the **codeforest.properties** file.
 
