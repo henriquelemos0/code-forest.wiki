@@ -25,7 +25,7 @@ What else do I need to run CodeForest?
 4. A folder containing the compiled tests. Default location: \[projectDir\]\target\test-classes
 
 ***
-What if they are somewhere else?
+What if they are located somewhere else?
 
 If one of the previous files (jacocoagent.jar and jaguar.jar) and folders (classes and test-classes) are not in the default location you need to specify them in a file named **codeforest.properties** .
 This file MUST be in the root of the project and follow this pattern.
@@ -49,9 +49,10 @@ OBS.: The backslash '\\' is a Java escape character for String and char literals
 ***
 What about the Heuristic?
 
-The default Heuristic is Tarantula.
+The default Heuristic is Tarantula. The other available heuristics are the following: 
+DRT, Jaccard; Kulczynski2; Minus; McCon; Ochiai; Op; Wong3; and Zoltar.
+  
 If you want to change that, use the **codeforest.properties** file.
-Choose one these [heuristics](https://github.com/henriquelemos0/jaguar/tree/master/src/main/java/br/usp/each/saeg/jaguar/heuristic/impl).
 
 Example:
 
